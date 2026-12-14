@@ -21,7 +21,6 @@
 - 🐍 Experienced in **Python, Pandas and SQL**
 - ⚙️ Interested in Data Engineering, Data Infrastructure & Backend Systems
 - 🌱 Currently exploring **Open Source Development**
-- 🎯 Preparing for **Google Summer of Code 2027**
 - 💬 Ask me about Python, SQL, ETL, BigQuery and GCP
 - 📄 [Check out my Resume](https://drive.google.com/file/d/1Wa75f9Fxsi96G6kvAlTTHEPVoaQ50XZ5/view?usp=drive_link)
 
